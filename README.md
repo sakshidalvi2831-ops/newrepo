@@ -1,2 +1,3 @@
 # newrepo
-my new repository
+my new repository.
+author-sakshi dalvi
